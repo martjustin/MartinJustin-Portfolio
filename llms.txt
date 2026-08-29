@@ -1,0 +1,35 @@
+# Martin Azihaiwe-Justin
+
+> Operational Intelligence & AI Quality Engineer (QA Automation Engineer / SDET) based in Lagos, Nigeria. 8+ years spanning global supply chain operations and software/AI quality engineering. Currently a QA Engineer at Oneflare Technology Solutions. Open to Quality Engineering, Test Automation, TestOps, and AI Systems Testing roles (remote, on-site, or hybrid), and to consulting engagements.
+
+## Also searches under these role titles
+QA Engineer, AI Testing Engineer, Software Tester, Functional Test Analyst, SDET, QA Automation Engineer. (Functional Test Analyst is an accurate title from his current role at Oneflare Technology Solutions.)
+
+## Core skills
+- Manual, functional, regression, and exploratory testing
+- Test automation: Python, Pytest, Playwright, Selenium
+- API testing (Postman), SQL and database validation
+- AI/LLM evaluation: hallucination, misclassification, and failure-boundary testing
+- CI/CD integration (GitHub Actions), Jira defect triage
+- Lean Six Sigma process optimization (root-cause analysis, cycle-time reduction)
+- Power BI / data pipeline validation
+
+## Experience
+- **QA Engineer — Oneflare Technology Solutions** (Jan 2025–Present): eCommerce ERP test strategy, Pytest/Playwright automation, cut manual regression time by 24 hours/cycle.
+- **QA Engineer, AI Workflow Automation — Genesis Digital Labs** (Jan 2024–Jan 2025): Evaluated AI-driven systems, built Python data-pipeline validation.
+- **BI & Logistics Analytics Manager — Nigerian Breweries (Heineken)** (2021–2023): Power BI dashboards, 98% reduction in depot stock-outs.
+- **Brewing Shift Operations Manager — Nigerian Breweries (Heineken)** (2015–2021): Lean Six Sigma work driving 14% cycle-time reduction and 3x filtration capacity increase.
+
+## Projects
+- **E-commerce Automation Framework** — End-to-end Playwright + TypeScript suite (Page Object Model) testing a live e-commerce demo site: search, cart, checkout, payment, account. Every failure gets AI-generated root-cause analysis via Groq, automatically.
+- **BugReel Pro** — Mobile-first bug-capture tool for freelance QA testers and crowdtesters, collapsing a 15–25 minute bug report into under 4 minutes. Build in progress, 85% complete.
+
+## Certifications
+ISTQB Foundation Level (in progress, Nov 2026), Agile Methodology (HP), Lean Six Sigma — Green Belt.
+
+## Links
+- Portfolio: https://martjustin.vercel.app/
+- Résumé (PDF): https://martjustin.vercel.app/assets/Martin_Azihaiwe-Justin_Resume.pdf
+- LinkedIn: https://www.linkedin.com/in/justin808
+- GitHub: https://github.com/martjustin
+- Email: justin_m01@outlook.com
